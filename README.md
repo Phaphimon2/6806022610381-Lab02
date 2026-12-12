@@ -187,3 +187,5 @@ git push
      5. ทุกฟังก์ชันใน `borrowRules.ts` ต้องคืนค่าเป็น array ใหม่เสมอโดยไม่แก้ไขข้อมูลเดิม (Immutability)
    - **เทสที่ยืนยัน:** ไฟล์ `test/borrowRules.test.ts` (กลุ่ม CP2–CP4 จำนวน 24 เทส) และ `test/ui.test.ts` (กลุ่ม CP5–CP6 จำนวน 12 เทส เช่น เทส "ยืมชิ้นที่ 4", "ชื่อว่าง", "กดลบ: รายการหาย และ id ใหม่ไม่ซ้ำกับของเดิม")
 
+## การใช้ AI
+- ใช้ AI ช่วยอธิบายแนวคิดเรื่อง Immutability (การใช้ `map` และ spread operator แทนการแก้ค่าใน array เดิม), ช่วยตรวจสอบ TypeScript error (เช่น การใช้ optional property `?` และ `instanceof`), และช่วยตรวจทานโค้ดในส่วนของการจัดการ DOM และ Event Delegation ใน `src/ui/main.ts`
