@@ -15,7 +15,8 @@
 export type Status = "available" | "borrowed" ; // TODO CP1
 
 export interface Equipment {
-    id: number
-    name: string
-    status: Status
-    borrowedBy: string} // TODO CP1
+    id: number;
+    name: string;
+    status: Status;
+    borrowedBy?: string;
+} // TODO CP1
